@@ -124,6 +124,8 @@ food-poisoning-analysis-2/
 
 ## 8. 실행 방법
 
+프로젝트 폴더에서 아래 명령으로 필요한 패키지를 설치합니다.
+
 ```bash
 pip install -r requirements.txt
 ```
