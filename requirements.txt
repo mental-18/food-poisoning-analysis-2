@@ -1,0 +1,9 @@
+pandas
+requests
+python-dotenv
+selenium
+beautifulsoup4
+lxml
+matplotlib
+seaborn
+jupyter
